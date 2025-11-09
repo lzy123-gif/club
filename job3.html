@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>古筝社2025春季招新</title>
+    <style>
+        /* 简单样式优化，确保板块间距和可读性 */
+        .section { margin: 50px 0; padding: 20px; border: 1px solid #eee; }
+        table { border-collapse: collapse; width: 80%; margin: 20px auto; }
+        td, th { border: 1px solid #333; padding: 10px; text-align: center; }
+        .back-top { display: block; margin: 20px 0; color: #0066cc; text-decoration: none; }
+        audio { margin: 20px 0; }
+        embed { display: block; margin: 20px auto; }
+    </style>
+</head>
+<body id="top"> <!-- 顶部锚点，用于“返回顶部” -->
+
+    <!-- 1. 左上角背景音乐（参考ex3_23） -->
+    <div>
+        <h3>古筝社主题曲</h3>
+        <!-- 需替换src为你下载的古筝社MP3路径，controls确保可点击播放 -->
+        <audio controls src="guzheng-theme.mp3">
+            您的浏览器不支持音频播放，请更新浏览器
+        </audio>
+    </div>
+
+    <!-- 2. 5组页内锚点链接（参考ex3_12） -->
+    <div>
+        <a href="#intro">社团简介</a> | 
+        <a href="#schedule">活动安排</a> | 
+        <a href="#showcase">风采展示</a> | 
+        <a href="#stories">社员故事</a> | 
+        <a href="#apply">在线报名</a>
+    </div>
+
+    <!-- 3. 社团简介板块 -->
+    <div id="intro" class="section">
+        <h2>古筝社社团简介</h2>
+          <p>古筝社成立于2010年，是学校历史最悠久的民乐类社团之一，以“传承古筝文化，奏响青春韵律”为宗旨，致力于为热爱古筝的同学提供学习、交流与展示的平台。社团现有成员80余人，涵盖大一至研究生各年级，既有零基础的入门者，也有通过十级考核的资深玩家。日常活动以“教学+练习+演出”三位一体展开：每周三晚7点在音乐楼302室开展基础教学，由社团骨干或外聘的古筝老师讲解指法、乐理及经典曲目；每周五下午为自由练习时间，成员可组队排练合奏曲目，或向学长学姐请教难点；每学期末举办“古筝之夜”专场演出，邀请全校师生观看，展示社团阶段性成果。</p>
+        <p>社团特色活动丰富多样：每年秋季的“新生古筝启蒙营”，通过3次集中培训帮助零基础成员掌握基本弹奏技巧；春季的“民乐交流季”，与校内二胡社、琵琶社联合举办跨社团合奏活动，探索民乐融合的可能性；此外，社团还会组织成员参与校外公益演出，如社区敬老活动、中小学民乐普及讲座等，让古筝声走出校园，传递传统文化魅力。成立15年来，古筝社累计培养了600余名古筝爱好者，部分成员在校外比赛中获奖，如2024年“全国大学生民乐邀请赛”古筝独奏三等奖。无论你是否有乐器基础，只要对古筝和传统文化感兴趣，都能在社团中找到属于自己的位置——这里有耐心的教学、温暖的同伴，更有无数个与古筝相伴的浪漫夜晚。</p>
+        <!-- 返回顶部按钮 -->
+        <a href="#top" class="back-top">🔝 返回顶部</a>
+    </div>
+
+    <!-- 4. 活动安排表格（参考ex3_16，跨行列设置） -->
+    <div id="schedule" class="section">
+        <h2>古筝社2025年春季学期活动安排表</h2>
+        <table>
+            <thead>
+                <!-- 第一行占4列 -->
+                <tr>
+                    <th colspan="4">古筝社2025年春季学期活动安排表</th>
+                </tr>
+                <!-- 第二行内容居中 -->
+                <tr>
+                    <th>活动名称</th>
+                    <th>时间</th>
+                    <th>地点</th>
+                    <th>参与对象</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>新成员见面会</td>
+                    <td>2025年3月10日 19:00</td>
+                    <td>音乐楼302室</td>
+                    <td>全体新成员</td>
+                </tr>
+                <tr>
+                    <td>古筝基础教学公开课</td>
+                    <td>2025年3月17日 19:00</td>
+                    <td>音乐楼302室</td> <!-- 与新成员见面会同教室 -->
+                    <td>零基础成员</td>
+                </tr>
+                <tr>
+                    <td>“民乐融合”跨社团排练</td>
+                    <td>2025年4月21日 15:00</td>
+                    <td>音乐楼大排练厅</td>
+                    <td>社团骨干+二胡社/琵琶社成员</td>
+                </tr>
+                <tr>
+                    <td>“古筝之夜”专场演出彩排</td>
+                    <td>2025年5月25日 18:00</td>
+                    <td>学校大礼堂</td>
+                    <td>全体成员</td>
+                </tr>
+                <tr>
+                    <td>“古筝之夜”专场演出</td>
+                    <td>2025年6月1日 19:30</td>
+                    <td>学校大礼堂</td>
+                    <td>全体成员+全校师生</td>
+                </tr>
+            </tbody>
+        </table>
+        <!-- 返回顶部按钮 -->
+        <a href="#top" class="back-top">🔝 返回顶部</a>
+    </div>
+
+    <!-- 5. 风采展示（图片+跳转club_intro.html，参考ex3_19+ex3_20） -->
+    <div id="showcase" class="section">
+        <h2>古筝社风采展示</h2>
+        <p>点击图片查看更多活动详情：</p>
+        <!-- 需替换src为你生成的古筝社图片路径，href指向club_intro.html -->
+        <a href="club_intro.html" target="_blank">
+            <img src="guzheng-performance.jpg" alt="古筝社日常演奏照片" width="600">
+        </a>
+        <p>（图片说明：古筝社成员在音乐楼302室日常合奏练习，成员涵盖不同年级，氛围轻松愉悦）</p>
+        <!-- 返回顶部按钮 -->
+        <a href="#top" class="back-top">🔝 返回顶部</a>
+    </div>
+
+    <!-- 6. 古筝社视频（参考ex3_25，embed标签导入MP4） -->
+    <div class="section">
+        <h2>古筝社活动视频</h2>
+        <!-- 需替换src为你用剪映制作的古筝社MP4路径，width/height可调整 -->
+        <embed src="guzheng-video.mp4" type="video/mp4" width="800" height="450">
+        <p>（视频说明：古筝社日常练习片段，含成员指法展示及合奏场景）</p>
+    </div>
+
+    <!-- 7. 社员故事板块 -->
+    <div id="stories" class="section">
+        <h2>古筝社社员故事（节选）</h2>
+              <p>“第一次听到古筝声，是在高中的文艺晚会上——学姐弹奏的《渔舟唱晚》，最后那段‘流水’的旋律，像真的有小船从湖面划过，一下子就把我抓住了。”现在读大二的林晓，是古筝社的教学骨干，回忆起与古筝的初遇，她眼里还带着光。刚入社时，林晓是彻彻底底的“零基础”，连古筝的21根弦对应哪个音都分不清，“第一次碰琴时，手指按在弦上又酸又疼，练了半小时就想放弃。”但社团里的学姐没有放弃她：每天陪她练1小时基本功，用贴纸在琴弦上标注音名，甚至把复杂的指法编成“顺口溜”——“托劈抹挑像摆手，勾剔打摘要轻柔”。</p>
+        <p>改变发生在入社后的第三个月。社团举办“小型茶话会”，要求每个人弹一首简单的曲子。林晓选了《茉莉花》，尽管过程中错了两个音，但当熟悉的旋律从自己指尖流出，看着同学们点头跟着节奏哼唱时，她突然觉得“所有的疼都值了”。从那以后，林晓成了音乐楼302室的“常客”，每天下课后都会去练1-2小时，周末甚至会待一下午。“有次为了练会《高山流水》里的‘滚拂’技巧，手指磨出了茧子，贴了创可贴继续练。”现在的林晓，不仅能熟练弹奏《广陵散》《春江花月夜》等经典曲目，还能教新成员基础指法，“上次有个大一的学妹跟我说，‘学姐，我现在也能弹《茉莉花》了’，那种成就感，比自己获奖还开心。”</p>
+        <p>除了技术的提升，古筝社还让林晓认识了一群“同频”的朋友。去年冬天，社团为准备“新年公益演出”，连续两周每天排练到晚上10点。“有天晚上突然下雪，我们没有伞，就一起抱着古筝跑回宿舍，虽然冻得手通红，但路上一直在哼排练的曲子，特别开心。”演出当天，她们合奏的《金蛇狂舞》赢得了台下最热烈的掌声，“下台后大家抱在一起哭，觉得所有的辛苦都有了回报。”林晓说，古筝社对她而言，早已不是“兴趣小组”那么简单，“这里是我在大学里的‘第二个家’，有我喜欢的音乐，还有一群一起为热爱努力的人。”</p>
+        <p>像林晓这样的故事，在古筝社还有很多：有从“觉得古筝老气”到“主动穿汉服弹《大鱼》”的男生王宇，有带着奶奶来听“古筝之夜”演出的女生张萌，还有因古筝结识、一起组建“民乐小乐队”的4个好朋友……如果你也想拥有这样的故事，如果你也想让指尖流淌出温柔的旋律，那么，古筝社2025年春季招新，等你来！</p>
+        <!-- 返回顶部按钮 -->
+        <a href="#top" class="back-top">🔝 返回顶部</a>
+    </div>
+
+    <!-- 8. 在线报名表（参考ex3_30，table承载表单） -->
+    <div id="apply" class="section">
+        <h2>古筝社在线报名表</h2>
+        <form action="" method="get">
+            <table>
+                <tr>
+                    <td>姓名：</td>
+                    <td><input type="text" name="name" required></td>
+                </tr>
+                <tr>
+                    <td>性别：</td>
+                    <td>
+                        <input type="radio" name="gender" value="male" required>男
+                        <input type="radio" name="gender" value="female" required>女
+                    </td>
+                </tr>
+                <tr>
+                    <td>出生日期：</td>
+                    <td>
+                        <input type="text" name="birth-year" placeholder="年（如2005）" required>
+                        <input type="text" name="birth-month" placeholder="月（如9）" required>
+                        <input type="text" name="birth-day" placeholder="日（如15）" required>
+                    </td>
+                </tr>
+                <tr>
+                    <td>联系方式：</td>
+                    <td>
+                        <input type="text" name="phone" placeholder="手机号" required>
+                        <input type="text" name="email" placeholder="邮箱" required>
+                    </td>
+                </tr>
+                <tr>
+                    <td>是否有古筝基础：</td>
+                    <td>
+                        <input type="radio" name="guzheng-base" value="yes" required>有
+                        <input type="radio" name="guzheng-base" value="no" required>无
+                    </td>
+                </tr>
+                <tr>
+                    <td>兴趣方向（可多选）：</td>
+                    <td>
+                        <input type="checkbox" name="interest" value="solo">古筝独奏
+                        <input type="checkbox" name="interest" value="ensemble">古筝合奏
+                        <input type="checkbox" name="interest" value="ancient">古风乐曲学习
+                        <input type="checkbox" name="interest" value="performance">校园演出
+                    </td>
+                </tr>
+                <tr>
+                    <td>年级：</td>
+                    <td>
+                        <select name="grade" required>
+                            <option value="">请选择年级</option>
+                            <option value="freshman">大一</option>
+                            <option value="sophomore">大二</option>
+                            <option value="junior">大三</option>
+                            <option value="senior">大四</option>
+                            <option value="graduate">研究生</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td>自我介绍：</td>
+                    <td>
+                        <textarea name="intro" rows="5" cols="50" placeholder="请简单介绍自己、以及加入古筝社的理由……" required></textarea>
+                    </td>
+                </tr>
+                <tr>
+                    <td>是否服从活动安排：</td>
+                    <td>
+                        <input type="radio" name="obey" value="yes" required>是
+                        <input type="radio" name="obey" value="no" required>否
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="2" style="text-align: center;">
+                        <input type="submit" value="提交报名">
+                        <input type="reset" value="重置表单">
+                    </td>
+                </tr>
+            </table>
+        </form>
+        <!-- 返回顶部按钮 -->
+        <a href="#top" class="back-top">🔝 返回顶部</a>
+    </div>
+
+</body>
+</html>
